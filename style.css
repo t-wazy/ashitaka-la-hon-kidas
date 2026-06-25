@@ -708,6 +708,11 @@ a {
         width: 210px;
     }
 
+    .hero-title {
+        white-space: nowrap;
+        font-size: clamp(0.9rem, 5vw, 1.6rem);
+    }
+
     .hero-rule {
         margin-left: auto;
         margin-right: auto;
