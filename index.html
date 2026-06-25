@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="アシタカ・ラ・ホン・キダス — 画家・哲学者のポートフォリオ">
+    <title>アシタカ・ラ・ホン・キダス ― Portfolio</title>
+
+    <!-- Google Fonts: Cinzel（ローマ風タイトル）+ EB Garamond（古典セリフ本文） -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cinzel+Decorative:wght@400;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========================================
+         タイムラインナビゲーション（右サイド固定）
+         ホバーでセクション名がツールチップ表示される
+         ======================================== -->
+    <nav class="timeline-nav" aria-label="セクションナビゲーション">
+        <ul>
+            <li><a href="#hero"   class="nav-dot" data-tooltip="序"><span class="dot"></span></a></li>
+            <li><a href="#work-1" class="nav-dot" data-tooltip="かつての栄光"><span class="dot"></span></a></li>
+            <li><a href="#work-2" class="nav-dot" data-tooltip="野心の挫折"><span class="dot"></span></a></li>
+            <li><a href="#work-3" class="nav-dot" data-tooltip="虚無の現実"><span class="dot"></span></a></li>
+            <li><a href="#work-4" class="nav-dot" data-tooltip="酒に溺れる日々"><span class="dot"></span></a></li>
+            <li><a href="#work-5" class="nav-dot" data-tooltip="無償の愛と最後の筆"><span class="dot"></span></a></li>
+            <li><a href="#work-6" class="nav-dot" data-tooltip="時を超える遺産"><span class="dot"></span></a></li>
+        </ul>
+    </nav>
+
+    <!-- ========================================
+         ヒーローセクション
+         縦位置肖像画 + 人物紹介
+         ======================================== -->
+    <section id="hero" class="hero">
+        <!-- 背景の光彩エフェクト -->
+        <div class="hero-bg-glow" aria-hidden="true"></div>
+
+        <div class="hero-content">
+            <!-- 肖像画（縦位置・額縁付き） -->
+            <div class="hero-portrait">
+                <img src="images/honkidasu_ver.png"
+                     alt="アシタカ・ラ・ホン・キダス 肖像画"
+                     loading="eager">
+            </div>
+
+            <!-- テキスト -->
+            <div class="hero-text">
+                <p class="hero-eyebrow">PORTFOLIO OF</p>
+                <h1 class="hero-title">アシタカ・ラ・ホン・キダス</h1>
+                <p class="hero-name-latin">ASHITAKA LA HON KIDAS</p>
+                <div class="hero-rule" aria-hidden="true"></div>
+                <p class="hero-tagline">画家　―　哲学者　―　生没年不明</p>
+                <blockquote class="hero-quote">
+                    "才能はある。ただ今まで、運に恵まれなかっただけだ。"
+                </blockquote>
+                <a href="#work-1" class="hero-cta">作品を見る</a>
+            </div>
+        </div>
+
+        <!-- スクロール誘導 -->
+        <div class="scroll-hint" aria-hidden="true">
+            <span>SCROLL</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- ========================================
+         作品セクション（6点）
+         各セクションは画像 + ストーリーテキストで構成
+         奇数セクション：画像左 / 偶数セクション：画像右（交互レイアウト）
+         ======================================== -->
+    <main>
+
+        <!-- 作品 I ：陽光のポートリコ -->
+        <article id="work-1" class="work-section">
+            <div class="work-inner">
+
+                <div class="work-image-wrap" data-animate="from-left">
+                    <div class="frame">
+                        <img src="images/honkidasu_001.png"
+                             alt="陽光のポートリコ — 幼少期の作品"
+                             loading="lazy">
+                    </div>
+                    <p class="image-caption">陽光のポートリコ</p>
+                </div>
+
+                <div class="work-text-wrap" data-animate="from-right">
+                    <span class="work-numeral">I</span>
+                    <p class="work-era">かつての栄光 ― 幼少期</p>
+                    <h2 class="work-title">陽光のポートリコ</h2>
+                    <div class="work-rule" aria-hidden="true"></div>
+                    <p class="work-body">
+                        アシタカは、幼くして絵画の才能を開花させた。彼の瑞々しく、生命力に満ちた初期作品は世に認められ、若くして富と名声を手に入れる。
+                    </p>
+                    <p class="work-body">
+                        陽光が差し込む美しい邸宅のポートリコで、大きなキャンバスに向かう彼の表情は、自信と希望に溢れていた。この時期の彼は自らを「運命の寵児」と信じ、その成功が永遠に続くと疑わなかった。
+                    </p>
+                </div>
+
+            </div>
+        </article>
+
+        <!-- 作品 II ：未完成の講壇 -->
+        <article id="work-2" class="work-section work-reverse">
+            <div class="work-inner">
+
+                <div class="work-text-wrap" data-animate="from-left">
+                    <span class="work-numeral">II</span>
+                    <p class="work-era">野心の挫折と静かなる嫉妬 ― 青年期〜成人期</p>
+                    <h2 class="work-title">未完成の講壇</h2>
+                    <div class="work-rule" aria-hidden="true"></div>
+                    <p class="work-body">
+                        成長したアシタカは、絵画だけでは満足できず、哲学者としての成功を夢見るようになる。彼の野心は大きく、世に名を残す哲学者になることを望んだ。
+                    </p>
+                    <p class="work-body">
+                        しかし、彼の哲学著作は絵画のような賞賛を浴びることはなかった。世間は彼の絵を求め続け、哲学には無関心だった。他人の成功に激しい嫉妬を抱きながら、彼はそれを「運が悪かっただけ」と自分に言い聞かせた。
+                    </p>
+                    <p class="work-body work-quote-inline">"運に恵まれなかっただけだ。"</p>
+                </div>
+
+                <div class="work-image-wrap" data-animate="from-right">
+                    <div class="frame">
+                        <img src="images/honkidasu_002.png"
+                             alt="未完成の講壇 — 空席の哲学講堂"
+                             loading="lazy">
+                    </div>
+                    <p class="image-caption">未完成の講壇</p>
+                </div>
+
+            </div>
+        </article>
+
+        <!-- 作品 III ：灰色の市場のキャンバス -->
+        <article id="work-3" class="work-section">
+            <div class="work-inner">
+
+                <div class="work-image-wrap" data-animate="from-left">
+                    <div class="frame">
+                        <img src="images/honkidasu_003.png"
+                             alt="灰色の市場のキャンバス — 困窮の時代"
+                             loading="lazy">
+                    </div>
+                    <p class="image-caption">灰色の市場のキャンバス</p>
+                </div>
+
+                <div class="work-text-wrap" data-animate="from-right">
+                    <span class="work-numeral">III</span>
+                    <p class="work-era">虚無の現実と最後の絵画 ― 困窮期</p>
+                    <h2 class="work-title">灰色の市場のキャンバス</h2>
+                    <div class="work-rule" aria-hidden="true"></div>
+                    <p class="work-body">
+                        哲学への野心は実らず、絵画からも遠ざかっていたアシタカは、次第に生活が困窮していく。止むを得ず、生活費を得るために何年かぶりに絵を描くことを決意する。
+                    </p>
+                    <p class="work-body">
+                        しかし久しぶりに描いた絵は、かつての瑞々しさを失っていた。市場に出した絵は思った以上の値が付かず、世間は彼の絵にも価値を認めなくなっていることを思い知らされた。
+                    </p>
+                </div>
+
+            </div>
+        </article>
+
+        <!-- 作品 IV ：虚飾の酒場 -->
+        <article id="work-4" class="work-section work-reverse">
+            <div class="work-inner">
+
+                <div class="work-text-wrap" data-animate="from-left">
+                    <span class="work-numeral">IV</span>
+                    <p class="work-era">酒に溺れる栄光の眺望 ― 現在</p>
+                    <h2 class="work-title">虚飾の酒場</h2>
+                    <div class="work-rule" aria-hidden="true"></div>
+                    <p class="work-body">
+                        自信を完全に失ったアシタカは、哲学も絵画も、新しいものを世に出しても受け入れられないのではないかという恐怖に怯えるようになった。
+                    </p>
+                    <p class="work-body">
+                        彼は陰鬱になり、かつての栄光への眺望に縋りつきながら、酒に溺れる日々を過ごす。
+                    </p>
+                    <p class="work-body work-quote-inline">"明日から本気を出す。"</p>
+                    <p class="work-body">
+                        その言い訳は、彼をますます堕落させていく。
+                    </p>
+                </div>
+
+                <div class="work-image-wrap" data-animate="from-right">
+                    <div class="frame">
+                        <img src="images/honkidasu_004.png"
+                             alt="虚飾の酒場 — 堕落の日々"
+                             loading="lazy">
+                    </div>
+                    <p class="image-caption">虚飾の酒場</p>
+                </div>
+
+            </div>
+        </article>
+
+        <!-- 作品 V ：無欲の贈り物 -->
+        <article id="work-5" class="work-section">
+            <div class="work-inner">
+
+                <div class="work-image-wrap" data-animate="from-left">
+                    <div class="frame">
+                        <img src="images/honkidasu_005.png"
+                             alt="無欲の贈り物 — 少女と牛"
+                             loading="lazy">
+                    </div>
+                    <p class="image-caption">無欲の贈り物</p>
+                </div>
+
+                <div class="work-text-wrap" data-animate="from-right">
+                    <span class="work-numeral">V</span>
+                    <p class="work-era">無償の愛と最後の筆 ― 晩年</p>
+                    <h2 class="work-title">無欲の贈り物</h2>
+                    <div class="work-rule" aria-hidden="true"></div>
+                    <p class="work-body">
+                        酒に溺れ、すべてを失い、いよいよ行き倒れ寸前となったアシタカ。そんな彼に、通りすがりの貧しい牛飼いの少女が、自らのわずかな食べ物を分け与え、彼の命を救う。
+                    </p>
+                    <p class="work-body">
+                        下心も名誉欲もなく、ただ目の前の弱者を救った少女の無償の優しさに、アシタカの凍てついた心は溶かされた。
+                    </p>
+                    <p class="work-body">
+                        彼は残った最後の絵の具と筆をとり、「自分のため」でも「名声のため」でもなく、ただ「彼女の喜びのため」だけに、彼女と愛牛の姿をキャンバスに描き、そっと贈り残した。
+                    </p>
+                </div>
+
+            </div>
+        </article>
+
+        <!-- 作品 VI ：不朽の名作「牛飼いと少女」 -->
+        <article id="work-6" class="work-section work-reverse work-finale">
+            <div class="work-inner">
+
+                <div class="work-text-wrap" data-animate="from-left">
+                    <span class="work-numeral">VI</span>
+                    <p class="work-era">時を超える遺産 ― 少女亡き後〜未来へ</p>
+                    <h2 class="work-title">不朽の名作<br>「牛飼いと少女」</h2>
+                    <div class="work-rule" aria-hidden="true"></div>
+                    <p class="work-body">
+                        アシタカはその後、名声を得ることなく静かにこの世を去った。しかし少女は、彼からもらった絵を「大切な宝物」として生涯飾り続けた。
+                    </p>
+                    <p class="work-body">
+                        少女が天に召された後、彼女の遺品の中にあったその絵が、とある篤志家の目に留まる。かつての虚栄や計算がすべて削ぎ落とされ、ただ「純粋な愛と感謝」だけが込められたその傑作は、瞬く間に世界に衝撃を与えた。
+                    </p>
+                    <p class="work-body">
+                        生前、彼がどれだけ望んでも手に入らなかった「歴史への名声」は、彼がすべてを諦め、ただ一人の少女のために紡いだ祈りによって、永遠のものとなったのである。
+                    </p>
+                </div>
+
+                <div class="work-image-wrap" data-animate="from-right">
+                    <!-- 最後の傑作は額縁を豪華に -->
+                    <div class="frame frame-grand">
+                        <img src="images/honkidasu_006.png"
+                             alt="不朽の名作「牛飼いと少女」— 美術館での展示"
+                             loading="lazy">
+                    </div>
+                    <p class="image-caption">不朽の名作「牛飼いと少女」</p>
+                </div>
+
+            </div>
+        </article>
+
+    </main>
+
+    <!-- ========================================
+         フッター
+         横位置肖像画 + 締めの言葉
+         ======================================== -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-portrait-wrap">
+                <img src="images/honkidasu_hor.png"
+                     alt="アシタカ・ラ・ホン・キダス 横臥像"
+                     loading="lazy">
+            </div>
+            <blockquote class="footer-quote">
+                "生前、彼がどれだけ望んでも手に入らなかった「歴史への名声」は、<br>
+                彼がすべてを諦め、ただ一人の少女のために紡いだ祈りによって、<br>
+                永遠のものとなったのである。"
+            </blockquote>
+            <p class="footer-name">ASHITAKA LA HON KIDAS</p>
+            <p class="footer-sub">アシタカ・ラ・ホン・キダス　（生没年不明）</p>
+        </div>
+    </footer>
+
+    <!-- ========================================
+         ライトボックス
+         画像クリックで拡大表示
+         ======================================== -->
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="画像拡大表示">
+        <div class="lightbox-overlay"></div>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="">
+            <button class="lightbox-close" aria-label="閉じる">&times;</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
